@@ -1,0 +1,55 @@
+# AI-Powered Interior Design Assistant - RAG Knowledge Base
+
+## Color Theory
+Color theory explains relationships between colors and helps designers create balanced palettes. Primary, secondary, and tertiary colors can be combined using complementary, analogous, monochromatic, and other schemes. Warm colors can create an energetic or cozy feeling, while cool colors can create a calm feeling. Light colors can help a compact room feel visually more open, especially when combined with good lighting.
+
+## Color Psychology
+Color psychology describes common emotional and perceptual associations with colors. Blue is often associated with calmness, green with nature and freshness, yellow with energy and warmth, and neutral colors with simplicity and balance. These are design considerations rather than universal rules. Personal preference, culture, lighting, and surrounding colors also affect perception.
+
+## Small Room Colors
+For a small room, light and moderately low-saturation colors can help maintain a visually open appearance. Soft whites, warm whites, light beige, pale gray, and gentle pastel shades can work well. A darker accent wall can add depth, but too many dark surfaces may make a compact room feel visually heavier. Natural and artificial lighting should be considered before finalizing a palette.
+
+## Furniture Selection
+Furniture should match the room's dimensions, purpose, circulation requirements, and style. In compact spaces, multifunctional furniture, storage beds, nesting tables, wall-mounted storage, and visually lighter furniture can be useful. Always compare actual furniture dimensions with available floor space before purchasing.
+
+## Space Planning
+Space planning organizes furniture, circulation, activity zones, and focal points. A good layout allows comfortable movement and keeps frequently used objects accessible. For a 10x12 living room, the final arrangement depends on door and window locations, focal points, number of users, and furniture dimensions. Furniture should not block major circulation routes.
+
+## Living Room Design
+A living room can be organized around a focal point such as a television, window, artwork, or architectural feature. Seating should support conversation while leaving comfortable movement paths. A sofa, chairs, center table, storage, and lighting should be selected as a coordinated group rather than as isolated items.
+
+## Bedroom Design
+A bedroom should support rest, storage, and comfortable movement. A calm palette, suitable bedside lighting, practical storage, and uncluttered surfaces can create a restful environment. Furniture scale should be appropriate to the room so that the bed and storage do not overwhelm the available floor area.
+
+## Lighting
+Interior lighting is commonly considered in three layers: ambient lighting for general illumination, task lighting for activities such as reading or working, and accent lighting for highlighting decorative or architectural features. Layered lighting is generally more flexible than depending on a single ceiling light. Natural daylight, window position, curtains, and room orientation should also be considered.
+
+## Materials
+Interior materials influence appearance, durability, maintenance, comfort, and cost. Common materials include wood, laminate, stone, ceramic tile, glass, metal, fabric, paint, and wallpaper. Material choice should consider the room's use, moisture exposure, traffic, maintenance requirements, durability, and budget.
+
+## Interior Styles
+Common interior styles include modern, contemporary, minimalist, Scandinavian, industrial, traditional, rustic, bohemian, and transitional. A style can be described using its typical colors, furniture forms, materials, textures, patterns, and decorative elements. Styles do not need to be followed as rigid rules; elements from different styles can be combined.
+
+## Modern Interior
+Modern interiors often emphasize clean forms, functional furniture, controlled decoration, and a relatively simple palette. Neutral backgrounds with carefully selected accent colors can create a clean appearance. Storage and lighting should support the uncluttered character of the space.
+
+## Minimalist Interior
+Minimalist design focuses on simplicity, functionality, visual clarity, and reducing unnecessary objects. A limited palette, purposeful furniture, concealed or organized storage, and open visual space are common characteristics. Minimalism does not mean that every room must be empty; it emphasizes intentional selection.
+
+## Scandinavian Interior
+Scandinavian-inspired interiors commonly use light colors, natural materials, simple furniture, functional layouts, and comfortable textiles. Natural light and a sense of warmth are often important. Wood tones, soft neutrals, and restrained decorative elements can support the style.
+
+## Budgeting
+Interior budgets can be divided among furniture, lighting, paint, flooring, storage, decor, labor, and contingency. Priorities should be established before purchasing. Prices vary by region, brand, quality, labor, and market conditions, so fixed prices should not be treated as universally accurate. A limited budget can focus first on functional needs, lighting, paint, and high-impact improvements.
+
+## Sustainable Design
+Sustainable interior design can include reusing existing furniture, choosing durable products, reducing unnecessary waste, using energy-efficient lighting, maximizing natural light, and selecting appropriate long-lasting materials. Designing for adaptability and maintenance can also extend the useful life of an interior.
+
+## Small Bedroom with Low Natural Light
+For a small bedroom with limited daylight, a light or soft neutral palette can help maintain visual openness. Layered lighting can compensate for limited natural light. Compact furniture and organized storage can reduce visual clutter. A calm modern look can be supported by simple furniture forms, restrained decoration, and a small number of coordinated colors.
+
+## Personalized Recommendations
+Useful personalization inputs include room type, room dimensions, number of occupants, door and window positions, natural-light conditions, preferred interior style, favorite colors, storage needs, maintenance preferences, and budget. If important information is missing, the assistant should state assumptions or ask for additional details rather than pretending to know the room configuration.
+
+## Safety and Professional Advice
+Interior-design suggestions are informational. Structural modifications, electrical changes, fire-safety decisions, major plumbing work, and building-code questions should be reviewed by qualified professionals and applicable local regulations. Furniture dimensions and installation requirements should be verified before implementation.
